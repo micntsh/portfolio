@@ -7,7 +7,7 @@
   <meta name="description" content="Michelle Natasha Irawan’s work on technical SEO for JN Engineering, a visitor website for Faunaland, and tools for tracking animal feed and beverage stock.">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Michelle Natasha Irawan | Web Portfolio">
-  <meta property="og:description" content="Web projects for JN Engineering and Faunaland, including a look inside two inventory tools.">
+  <meta property="og:description" content="Web projects for JN Engineering and Faunaland, including a visitor website and a mobile inventory project for animal feed and beverages.">
   <meta property="og:url" content="https://micntsh.github.io/portfolio/">
   <link rel="stylesheet" href="assets/fonts/roboto-mono.css">
   <link rel="stylesheet" href="assets/style.css">
@@ -55,31 +55,24 @@
             </div>
           </a>
         </article>
-        <article class="project">
-          <a class="project-link" href="projects/faunaland-inventory/#feed">
-            <div class="project-image inventory-preview feed-preview" aria-hidden="true">
-              <img class="form-preview" src="projects/faunaland-inventory/images/feed-entry-detail.webp" width="360" height="609" alt="" loading="lazy">
-              <img class="catalog-preview" src="projects/faunaland-inventory/images/feed-catalog-detail.webp" width="360" height="471" alt="" loading="lazy">
+        <article id="faunaland-inventory" class="project inventory-feature">
+          <a class="project-link" href="projects/faunaland-inventory/" aria-labelledby="inventory-title" aria-describedby="inventory-summary">
+            <div class="inventory-cover" aria-hidden="true">
+              <div class="inventory-column">
+                <span>Animal feed</span>
+                <img src="projects/faunaland-inventory/images/feed-entry.webp" width="390" height="999" alt="" loading="lazy">
+              </div>
+              <div class="inventory-column">
+                <span>Beverages</span>
+                <img src="projects/faunaland-inventory/images/beverage-entry.webp" width="390" height="660" alt="" loading="lazy">
+                <img src="projects/faunaland-inventory/images/beverage-report.webp" width="476" height="230" alt="" loading="lazy">
+              </div>
             </div>
             <div class="project-body">
               <p class="discipline">Google Apps Script &amp; Google Sheets</p>
-              <h3>Faunaland feed inventory</h3>
-              <p>A tool for recording feed purchases, tracking ingredients, and counting portions prepared for visitors.</p>
-              <span class="project-action">View screenshots <span aria-hidden="true">→</span></span>
-            </div>
-          </a>
-        </article>
-        <article class="project">
-          <a class="project-link" href="projects/faunaland-inventory/#beverages">
-            <div class="project-image inventory-preview beverage-preview" aria-hidden="true">
-              <img class="form-preview" src="projects/faunaland-inventory/images/beverage-entry-detail.webp" width="360" height="609" alt="" loading="lazy">
-              <img class="catalog-preview" src="projects/faunaland-inventory/images/beverage-catalog-detail.webp" width="360" height="471" alt="" loading="lazy">
-            </div>
-            <div class="project-body">
-              <p class="discipline">Google Apps Script &amp; Google Sheets</p>
-              <h3>Faunaland beverage inventory</h3>
-              <p>Staff log drinks coming in and going out, with purchase units for individual bottles, packs, and cases.</p>
-              <span class="project-action">View screenshots <span aria-hidden="true">→</span></span>
+              <h3 id="inventory-title">Faunaland Inventory</h3>
+              <p id="inventory-summary">Staff at Faunaland Buperta log animal feed and drinks on their phones. Google Sheets summarizes purchases, stock issued, and feeding cups prepared for visitors.</p>
+              <span class="project-action">See the forms and reports <span aria-hidden="true">→</span></span>
             </div>
           </a>
         </article>
