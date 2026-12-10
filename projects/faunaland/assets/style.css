@@ -19,13 +19,12 @@
 html { scroll-behavior: smooth; }
 body {
   margin: 0;
-  font-family: var(--font-mono);
+  font-family: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
   color: var(--teks);
   background: var(--krem);
   line-height: 1.6;
 }
 img { max-width: 100%; display: block; }
-button, input, select, textarea { font-family: inherit; }
 a { color: var(--hijau); }
 h1, h2, h3 { line-height: 1.2; margin: 0 0 .5em; }
 h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); }
@@ -246,7 +245,7 @@ h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); }
 
 .sukses { text-align: center; }
 .sukses-ikon { width: 72px; height: 72px; border-radius: 50%; background: var(--hijau); color: var(--putih); display: grid; place-items: center; font-size: 2.2rem; margin: 0 auto 16px; }
-.kode-booking { font-size: 1.5rem; font-weight: 800; letter-spacing: .08em; background: var(--hijau-muda); padding: 12px; border-radius: 10px; margin: 12px 0; }
+.kode-booking { font-family: ui-monospace, Consolas, monospace; font-size: 1.5rem; font-weight: 800; letter-spacing: .08em; background: var(--hijau-muda); padding: 12px; border-radius: 10px; margin: 12px 0; }
 
 .tersembunyi { display: none !important; }
 
@@ -256,7 +255,7 @@ h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); }
   .ringkasan { position: static; }
   .footer-grid { grid-template-columns: 1fr 1fr; }
 }
-@media (max-width: 64rem) {
+@media (max-width: 680px) {
   .nav-toggle { display: block; }
   .nav-menu {
     display: none; position: absolute; top: 64px; left: 0; right: 0; flex-direction: column;
@@ -265,8 +264,6 @@ h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); }
   .nav-menu.buka { display: flex; }
   .nav-menu li a { display: block; padding: 12px 0; }
   .nav-menu .tombol { margin-top: 8px; }
-}
-@media (max-width: 680px) {
   .info-grid, .satwa-grid, .acara-grid, .ulasan-grid, .ig-grid, .footer-grid, .dua-kolom { grid-template-columns: 1fr; }
   .bagian { padding: 56px 0; }
   .hero { padding: 64px 0 96px; }
