@@ -1,0 +1,15 @@
+[hidden] { display: none !important; }
+.demo-bar { background: #f4edcd; color: #193e2e; font: 600 .87rem/1.45 system-ui, sans-serif; }
+.demo-bar .wadah { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .3rem 1rem; padding-block: .65rem; }
+.demo-bar a, .footer a { text-decoration: underline; text-underline-offset: .2em; }
+.demo-bar a:focus-visible, a:focus-visible, button:focus-visible, select:focus-visible { outline: 3px solid #c8751c; outline-offset: 3px; }
+#ticket-form select { width: 100%; padding: .7rem; border: 1px solid #aab8ad; border-radius: .45rem; background: white; color: #193e2e; font: inherit; }
+#ticket-form button { margin-top: 1rem; }
+.booking-lines { display: grid; grid-template-columns: auto 1fr; gap: .7rem 1rem; margin: 1rem 0 1.5rem; }
+.booking-lines dd { margin: 0; font-weight: 700; }
+#confirmation:not(:empty) { margin: 1rem 0; padding: 1rem; border-left: 3px solid #1b6846; background: #e7f4eb; }
+@media (max-width: 550px) {
+  .demo-bar .wadah { display: grid; }
+  .booking-lines { grid-template-columns: 1fr; gap: .25rem; }
+  .booking-lines dd { margin-bottom: .5rem; }
+}

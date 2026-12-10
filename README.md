@@ -1,14 +1,7 @@
-# portfolio
+# Michelle Natasha Irawan — Web Portfolio
 
-My personal portfolio site — a single static page built with plain HTML/CSS and hosted on GitHub Pages.
+[Open the portfolio](https://micntsh.github.io/portfolio/).
 
-## Structure
+The site uses plain HTML, CSS, and JavaScript. The projects section links to [JN Engineering](https://jn-eng.com/) and a [Faunaland visitor-site demo](https://micntsh.github.io/portfolio/projects/faunaland/). The demo uses sample visitor information and simulates ticket booking entirely in the browser.
 
-- `index.html` — the site's single page
-- `assets/style.css` — styling
-- `assets/resume.pdf` — downloadable resume/CV (placeholder — replace with your real file)
-- `.nojekyll` — tells GitHub Pages to serve the site as-is, without Jekyll processing
-
-## Customizing
-
-This is a starter scaffold. Replace the placeholder copy in `index.html` and swap `assets/resume.pdf` for your actual resume or CV.
+To preview locally, run `python -m http.server 8000` in this folder and open `http://localhost:8000/`.

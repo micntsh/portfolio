@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,follow">
+  <title>Simulasi tiket | Faunaland</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <link rel="stylesheet" href="assets/demo.css">
+  <script src="assets/tickets.js" defer></script>
+</head>
+<body>
+  <aside class="demo-bar"><div class="wadah"><a href="../../#work">← Portfolio Michelle</a><span>Demo portofolio · Harga contoh, tanpa pembayaran.</span></div></aside>
+  <nav class="nav"><div class="wadah"><a href="./" class="logo"><span class="logo-ikon" aria-hidden="true">🐾</span> Faunaland</a><a href="./#cabang">Lihat cabang</a></div></nav>
+  <header class="halaman-kepala"><div class="wadah"><h1>Simulasi tiket</h1><p>Coba pilih cabang, tanggal kunjungan, dan jumlah tiket.</p></div></header>
+  <main class="wadah tiket-tata">
+    <form id="ticket-form" class="panel">
+      <h2>Pilih kunjungan</h2>
+      <div class="bidang">
+        <label for="branch">Cabang</label>
+        <select id="branch" name="c">
+              <option value="cibubur" data-weekday="85000" data-weekend="98000">Faunaland Buperta Cibubur</option>
+              <option value="ancol" data-weekday="85000" data-weekend="98000">Faunaland Ancol</option>
+              <option value="bandung" data-weekday="85000" data-weekend="98000">Faunaland Bandung</option>
+        </select>
+      </div>
+      <div class="bidang">
+        <label for="visit-date">Tanggal kunjungan</label>
+        <input id="visit-date" type="date" required>
+      </div>
+      <div class="bidang">
+        <label for="quantity">Jumlah tiket masuk</label>
+        <input id="quantity" type="number" inputmode="numeric" value="1" min="1" max="20" step="1" required>
+      </div>
+      <button class="tombol tombol-utama" type="submit">Lihat ringkasan</button>
+      <noscript><p>Aktifkan JavaScript untuk mencoba simulasi tiket ini.</p></noscript>
+    </form>
+    <section class="panel" aria-labelledby="summary-title">
+      <h2 id="summary-title">Ringkasan kunjungan</h2>
+      <p id="instruction">Pilih kunjungan untuk melihat ringkasan dan total harga contoh.</p>
+      <div id="review" hidden>
+        <dl class="booking-lines"><dt>Cabang</dt><dd id="place"></dd><dt>Tanggal</dt><dd id="date-label"></dd><dt>Tiket masuk</dt><dd id="items"></dd><dt>Total contoh</dt><dd id="amount"></dd></dl>
+        <button id="confirm" type="button" class="tombol tombol-hijau">Selesaikan simulasi</button>
+      </div>
+      <p id="confirmation" tabindex="-1" role="status" aria-live="polite"></p>
+      <button type="button" id="again" class="tombol tombol-garis" hidden>Coba lagi</button>
+    </section>
+  </main>
+  <footer class="footer"><div class="wadah"><a href="./">← Beranda demo Faunaland</a></div></footer>
+</body>
+</html>

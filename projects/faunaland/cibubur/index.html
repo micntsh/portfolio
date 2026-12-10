@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Faunaland Buperta Cibubur | Demo portofolio</title>
+  <meta name="description" content="Demo situs pengunjung Faunaland dengan panduan cabang, galeri satwa, dan simulasi pemesanan tiket.">
+
+
+  <link rel="stylesheet" href="../assets/style.css">
+<meta name="robots" content="noindex,follow">
+<link rel="stylesheet" href="../assets/demo.css">
+<script src="../assets/visitor.js" defer></script>
+</head>
+<body data-cabang="cibubur" data-akar="../">
+
+<aside class="demo-bar"><div class="wadah">
+<a href="../../../#work">← Portfolio Michelle</a><span>Demo portofolio · Informasi kunjungan dan harga adalah contoh.</span>
+</div></aside><nav class="nav">
+  <div class="wadah">
+    <a href="../index.html" class="logo"><span class="logo-ikon" aria-hidden="true">🐾</span><span>Faunaland</span> <span class="logo-cabang">Cibubur</span></a>
+    <button class="nav-toggle" aria-label="Buka menu" aria-expanded="false">☰</button>
+    <ul class="nav-menu">
+      <li><label class="pilih-cabang"><span class="sr">Cabang</span>📍 <select aria-label="Pilih cabang" data-branch-select=""><option value="../cibubur/" selected>Cibubur</option>
+<option value="../ancol/">Ancol</option>
+<option value="../bandung/">Bandung</option></select></label></li>
+      <li><a href="#info">Info</a></li>
+      <li><a href="#satwa">Satwa</a></li>
+      <li><a href="#rombongan">Rombongan</a></li>
+      <li><a href="#lokasi">Lokasi dan fasilitas</a></li>
+      <li><a href="../tiket.html?c=cibubur" class="tombol tombol-utama">Coba tiket demo</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero" style="background:linear-gradient(100deg,rgba(19,61,40,.94),rgba(19,61,40,.72) 44%,rgba(19,61,40,.05) 85%),url('../assets/img/hero.jpg') center/cover">
+  <div class="wadah">
+    <span class="label" style="color:var(--kuning)">Faunaland · <span>Jakarta Timur</span></span>
+    <h1>Faunaland Buperta Cibubur</h1>
+    <p>Kebun binatang kota seluas 10 hektare di Bumi Perkemahan Pramuka Cibubur — jelajahi jalur harimau, beri makan kapibara, dan temui buaya putih.</p>
+    <div class="hero-aksi">
+      <a href="../tiket.html?c=cibubur" class="tombol tombol-utama">Coba tiket demo</a>
+      <a href="#rombongan" class="tombol tombol-garis">Rombongan Sekolah</a>
+    </div>
+  </div>
+</header>
+
+<section id="info" class="bagian" style="padding-top:0">
+  <div class="wadah">
+    <div class="info-grid">
+      <div class="kartu">
+        <h3>
+<span aria-hidden="true">🕗</span> Jam Operasional</h3>
+        <p><span>Buka setiap hari</span><br>
+          <strong>Sen–Jum 09.00–17.00 · Sab–Min 08.00–17.00 WIB</strong><br></p>
+      </div>
+      <div class="kartu">
+        <h3>
+<span aria-hidden="true">🎟️</span> Harga Tiket</h3>
+        <ul class="daftar-harga" data-harga-ringkas>
+<li>
+<span>Senin–Jumat</span><strong>Rp85.000</strong>
+</li>
+<li>
+<span>Sabtu–Minggu</span><strong>Rp98.000</strong>
+</li>
+</ul>
+        <p style="margin-top:8px;font-size:.9rem">Anak di bawah 2 tahun gratis. Makanan dari luar akan dikenakan biaya.</p>
+      </div>
+      <div class="kartu">
+        <h3>
+<span aria-hidden="true">📍</span> Lokasi</h3>
+        <p>Di dalam kawasan Bumi Perkemahan Pramuka (Buperta) Cibubur.</p>
+        <p style="margin-top:6px">Jl. Jambore No. 1, Pondok Ranggon, Kec. Cipayung, Jakarta Timur, DKI Jakarta 13860</p>
+        <p style="margin-top:10px"><a href="#lokasi">Lokasi dan fasilitas</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<section id="satwa" class="bagian bagian-putih">
+  <div class="wadah">
+    <div class="judul-bagian">
+      <span class="label">Koleksi Satwa</span>
+      <h2>Temui penghuni <span>Cibubur</span>
+</h2>
+      <p>Burung, mamalia, reptil, dan amfibi dari berbagai belahan dunia.</p>
+    </div>
+    <div class="satwa-grid" id="daftar-satwa">
+<article class="satwa"><div class="satwa-gambar"><img src="../assets/img/buaya-putih.jpg" alt="Buaya Putih" loading="lazy" width="800" height="600"></div>
+<div class="satwa-isi">
+<span class="tag">Koleksi unggulan</span><h3>Buaya Putih</h3>
+<p>Buaya albino yang langka — salah satu daya tarik utama Faunaland.</p>
+</div></article><article class="satwa"><div class="satwa-gambar"><img src="../assets/img/harimau-putih.jpg" alt="Harimau Putih" loading="lazy" width="800" height="600"></div>
+<div class="satwa-isi">
+<span class="tag">Tiger Trail</span><h3>Harimau Putih</h3>
+<p>Lihat dari dekat lewat jalur khusus yang melintasi habitatnya.</p>
+</div></article><article class="satwa"><div class="satwa-gambar"><img src="../assets/img/jerapah.jpg" alt="Jerapah" loading="lazy" width="800" height="600"></div>
+<div class="satwa-isi">
+<span class="tag">Area Safari</span><h3>Jerapah</h3>
+<p>Satwa tertinggi di dunia — tatap matanya dari dekat di area safari.</p>
+</div></article><article class="satwa"><div class="satwa-gambar"><img src="../assets/img/kapibara.jpg" alt="Kapibara" loading="lazy" width="800" height="600"></div>
+<div class="satwa-isi">
+<span class="tag">Bisa diberi makan</span><h3>Kapibara</h3>
+<p>Hewan pengerat terbesar di dunia yang jinak dan menggemaskan.</p>
+</div></article><article class="satwa"><div class="satwa-gambar"><img src="../assets/img/lemur.jpg" alt="Lemur" loading="lazy" width="800" height="600"></div>
+<div class="satwa-isi">
+<span class="tag">Primata</span><h3>Lemur</h3>
+<p>Primata lincah dari Madagaskar dengan ekor bergaris khasnya.</p>
+</div></article>
+</div>
+  </div>
+</section>
+
+<section id="aktivitas" class="bagian">
+  <div class="wadah">
+    <div class="judul-bagian">
+      <span class="label">Aktivitas</span>
+      <h2>Lebih dari sekadar melihat</h2>
+      <p>Pengalaman interaktif untuk anak, keluarga, dan rombongan sekolah.</p>
+    </div>
+    <ul class="jadwal" id="daftar-aktivitas">
+<li>
+<time aria-hidden="true">🐅</time><div>
+<strong>Walkthrough Tiger Trail</strong><span>Berjalan di jalur khusus yang melintasi habitat harimau, bukan sekadar melihat dari balik pagar.</span>
+</div>
+</li>
+<li>
+<time aria-hidden="true">🥕</time><div>
+<strong>Animal Feeding</strong><span>Beri makan harimau, unta &amp; kambing, kapibara, atau meerkat.</span>
+</div>
+</li>
+<li>
+<time aria-hidden="true">🦴</time><div>
+<strong>Osteology Museum</strong><span>Belajar anatomi hewan lewat koleksi kerangka satwa.</span>
+</div>
+</li>
+<li>
+<time aria-hidden="true">🎨</time><div>
+<strong>Aktivitas Seru</strong><span>Permainan dan kegiatan kreatif yang dirancang untuk anak-anak.</span>
+</div>
+</li>
+<li>
+<time aria-hidden="true">🍽️</time><div>
+<strong>Makan Siang</strong><span>Paket Rp35.000: Fish Popcorn, Ayam Goreng Kremes, Chicken Teriyaki, atau Taiwanese Chicken Crispy.</span>
+</div>
+</li>
+</ul>
+  </div>
+</section>
+
+<section id="rombongan" class="bagian bagian-putih">
+  <div class="wadah">
+    <div class="judul-bagian">
+      <span class="label">Field Trip &amp; Rombongan</span>
+      <h2>Paket sekolah di <span>Cibubur</span>
+</h2>
+      <p>Contoh paket per orang dalam rancangan situs pengunjung.</p>
+    </div>
+    <div class="paket-grid" id="daftar-paket">
+<article class="paket"><h3>Tiket Masuk</h3>
+<p class="paket-min">Tanpa minimum</p>
+<div class="paket-harga">
+<strong>Rp85.000</strong><small>/orang · harga contoh hari kerja</small>
+</div>
+<p>Tiket masuk saja. Bisa tambah makan siang Rp35.000/porsi.</p></article><article class="paket"><h3>Paket Grup</h3>
+<p class="paket-min">Min. 10 orang</p>
+<div class="paket-harga">
+<strong>Rp77.000</strong><small>/orang · harga contoh hari kerja</small>
+</div>
+<p>Termasuk Group Tour Guide. Bisa tambah makan siang Rp35.000/porsi.</p></article><article class="paket"><h3>Paket Study Tour</h3>
+<p class="paket-min">Min. 20 orang</p>
+<div class="paket-harga">
+<strong>Rp135.000</strong><small>/orang · harga contoh hari kerja</small>
+</div>
+<p>Termasuk Animal Feeding, Activities, Lunch &amp; Study Guide.</p></article><article class="paket"><h3>Paket Feeding</h3>
+<p class="paket-min">Tanpa minimum</p>
+<div class="paket-harga">
+<strong>Rp100.000</strong><small>/orang · harga contoh hari kerja</small>
+</div>
+<p>Termasuk Animal Feeding (Harimau / Unta &amp; Kambing / Kapibara / Meerkat). Tanpa makan siang.</p></article>
+</div>
+
+  </div>
+</section>
+
+
+
+
+
+<section id="lokasi" class="bagian">
+  <div class="wadah lokasi-tata">
+    <div>
+      <span class="label">Lokasi &amp; Fasilitas</span>
+      <h2>Cara ke <span>Cibubur</span>
+</h2>
+      <p>Jl. Jambore No. 1, Pondok Ranggon, Kec. Cipayung, Jakarta Timur, DKI Jakarta 13860</p>
+      <p style="margin:12px 0 20px"><a href="https://www.google.com/maps/search/?api=1&amp;query=Faunaland+Buperta+Cibubur" target="_blank" rel="noopener" class="tombol tombol-hijau">Petunjuk arah di Google Maps</a></p>
+      <div id="fasilitas">
+        <h3>Fasilitas</h3>
+        <ul class="fasilitas" id="daftar-fasilitas">
+<li>Parkir mobil &amp; bus</li>
+<li>Musala</li>
+<li>Toilet</li>
+<li>Restoran</li>
+<li>Area bermain anak</li>
+<li>Toko suvenir</li>
+</ul>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+
+<section id="faq" class="bagian">
+  <div class="wadah">
+    <div class="judul-bagian">
+      <span class="label">FAQ</span>
+      <h2>Pertanyaan seputar <span>Cibubur</span>
+</h2>
+    </div>
+    <div class="faq" id="daftar-faq">
+<details><summary>Bagaimana cara melihat informasi cabang?</summary><p>Pilih cabang untuk melihat koleksi satwa, aktivitas, dan fasilitas yang ditampilkan di demo.</p></details><details><summary>Bagaimana cara mencoba pemesanan tiket?</summary><p>Pilih tanggal dan jumlah tiket, lalu lanjutkan ke ringkasan. Semua langkah berjalan sebagai simulasi di browser.</p></details>
+</div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wadah">
+    <h2>Siap berpetualang di <span>Cibubur</span>?</h2>
+    <p>Pilih cabang untuk mencoba pemesanan tiket di demo.</p>
+    <a href="../tiket.html?c=cibubur" class="tombol tombol-utama">Coba tiket demo</a>
+  </div>
+</section>
+
+
+
+
+
+
+<footer class="footer"><div class="wadah"><a href="../../../#work">← Kembali ke portfolio Michelle</a></div></footer>
+</body>
+</html>

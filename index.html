@@ -1,52 +1,85 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>portfolio</title>
-<link rel="stylesheet" href="assets/style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Michelle Natasha Irawan | Web Portfolio</title>
+  <meta name="description" content="Web projects by Michelle Natasha Irawan, including technical SEO for JN Engineering and a visitor website prototype for Faunaland.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Michelle Natasha Irawan | Web Portfolio">
+  <meta property="og:description" content="Explore my work on JN Engineering and the Faunaland visitor experience.">
+  <meta property="og:url" content="https://micntsh.github.io/portfolio/">
+  <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
-  <header class="topbar">
-    <span class="brand">micntsh</span>
-    <a class="btn-download" href="assets/resume.pdf" download>Download the PDF</a>
+  <a class="skip" href="#work">Skip to projects</a>
+  <header class="masthead wrap">
+    <a class="wordmark" href="#top">Michelle Irawan</a>
+    <nav aria-label="Main navigation">
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
   </header>
-
-  <main class="hero">
-    <h1>portfolio</h1>
-    <p class="tagline">This page is a starter scaffold. Replace this copy and add your real projects.</p>
+  <main id="top" class="wrap">
+    <section class="intro" aria-labelledby="name">
+      <h1 id="name">Michelle<br><em>Natasha Irawan</em></h1>
+      <div class="intro-copy">
+        <p>I work on websites and digital campaigns, from making product pages easier to find to tracking what happens after an ad click.</p>
+        <a class="text-link" href="#work">Explore my work <span aria-hidden="true">↓</span></a>
+      </div>
+    </section>
+    <section class="work" id="work" aria-labelledby="work-heading">
+      <h2 id="work-heading">Selected work</h2>
+      <div class="projects">
+        <article class="project">
+          <a class="project-link" href="https://jn-eng.com/">
+            <div class="project-image machine"><img src="assets/jn-engineering.webp" width="960" height="540" alt="Automated cup-filling machinery on the JN Engineering production floor"></div>
+            <div class="project-body">
+              <p class="discipline">Technical SEO &amp; web performance</p>
+              <h3>JN Engineering</h3>
+              <p>I worked on the product pages for an Indonesian packaging machinery manufacturer. I added structured data and reduced page weight to make the site faster to load.</p>
+              <span class="project-action">Visit the website <span aria-hidden="true">↗</span></span>
+            </div>
+          </a>
+        </article>
+        <article class="project">
+          <a class="project-link" href="projects/faunaland/">
+            <div class="project-image wildlife"><img src="projects/faunaland/assets/img/hero.jpg" width="1920" height="1080" alt="A giraffe at Faunaland Buperta Cibubur"></div>
+            <div class="project-body">
+              <p class="discipline">Web development &amp; visitor experience</p>
+              <h3>Faunaland</h3>
+              <p>A visitor website with branch guides, animal galleries, and a ticket-booking prototype. You can choose a branch and try the booking flow in your browser.</p>
+              <span class="project-action">Explore the demo <span aria-hidden="true">→</span></span>
+            </div>
+          </a>
+        </article>
+      </div>
+    </section>
+    <section class="about" id="about" aria-labelledby="about-heading">
+      <h2 id="about-heading">About me</h2>
+      <div>
+        <p>I studied Informatics at Institut Teknologi Harapan Bangsa in Bandung. I manage Google Ads and Meta Ads campaigns at PT Manifest Digital Kreatif, build landing pages, and set up tracking so clients can see which campaigns bring in enquiries.</p>
+        <p>I’ve also tested web applications at Systeric, worked on web development at Vistek, and managed hosting and domain settings for Faunaland Buperta.</p>
+      </div>
+      <div class="skills">
+        <h3>Tools I use</h3>
+        <ul>
+          <li>Google Ads &amp; Meta Ads</li>
+          <li>Google Analytics &amp; Tag Manager</li>
+          <li>HTML, CSS, JavaScript &amp; Laravel</li>
+        </ul>
+      </div>
+    </section>
   </main>
-
-  <section class="section" id="about">
-    <h2>About</h2>
-    <p>Write a short introduction about yourself here.</p>
-  </section>
-
-  <section class="section" id="work">
-    <h2>Selected Work</h2>
-    <div class="grid">
-      <article class="card">
-        <h3>Project One</h3>
-        <p>Short description of the project goes here.</p>
-      </article>
-      <article class="card">
-        <h3>Project Two</h3>
-        <p>Short description of the project goes here.</p>
-      </article>
-      <article class="card">
-        <h3>Project Three</h3>
-        <p>Short description of the project goes here.</p>
-      </article>
+  <footer id="contact">
+    <div class="wrap contact">
+      <h2>Get in touch</h2>
+      <div>
+        <a href="https://www.linkedin.com/in/michllntsh/">LinkedIn <span aria-hidden="true">↗</span></a>
+        <a href="https://github.com/micntsh">GitHub <span aria-hidden="true">↗</span></a>
+      </div>
     </div>
-  </section>
-
-  <section class="section" id="contact">
-    <h2>Contact</h2>
-    <p>you@example.com</p>
-  </section>
-
-  <footer class="footer">
-    <p>&copy; 2026 micntsh. Built with GitHub Pages.</p>
   </footer>
 </body>
 </html>
