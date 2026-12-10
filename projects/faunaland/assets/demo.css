@@ -1,5 +1,5 @@
 [hidden] { display: none !important; }
-.demo-bar { background: #f4edcd; color: #193e2e; font: 600 .87rem/1.45 system-ui, sans-serif; }
+.demo-bar { background: #f4edcd; color: #193e2e; font-size: .87rem; font-weight: 600; line-height: 1.45; }
 .demo-bar .wadah { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .3rem 1rem; padding-block: .65rem; }
 .demo-bar a, .footer a { text-decoration: underline; text-underline-offset: .2em; }
 .demo-bar a:focus-visible, a:focus-visible, button:focus-visible, select:focus-visible { outline: 3px solid #c8751c; outline-offset: 3px; }
