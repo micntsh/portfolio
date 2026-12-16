@@ -8,6 +8,7 @@
 .screens { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; gap: clamp(1.4rem, 2.5vw, 2rem); margin-top: 1.5rem; }
 .screens figure { margin: 0; min-width: 0; }
 .screens figure:first-child { grid-column: 1; grid-row: 1 / span 2; }
+.feed .screens figure:first-child { grid-row: 1 / span 3; }
 .screen-link { display: block; text-decoration: none; }
 .screen-frame { display: block; padding: clamp(.65rem, 1.3vw, 1.1rem); border-radius: .25rem; background: #d7dfcf; }
 .beverage .screen-frame { background: #d9e3e9; }
@@ -23,6 +24,6 @@ figcaption { color: var(--muted); font-size: .93rem; }
 }
 @media (max-width: 520px) {
   .screens { grid-template-columns: 1fr; }
-  .screens figure:first-child { grid-area: auto; }
+  .screens figure:first-child, .feed .screens figure:first-child { grid-area: auto; }
   .gallery-heading { padding-top: 2.4rem; }
 }

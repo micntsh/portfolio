@@ -18,13 +18,14 @@
   <main class="wrap gallery">
     <header class="gallery-heading">
       <h1>Faunaland Inventory</h1>
-      <p>Faunaland Buperta uses the same workflow for animal feed and beverages. Staff record stock movements on their phones, manage items and units, and review the numbers in Google Sheets. Select a screenshot to see it at full size.</p>
+      <p>Faunaland Buperta uses the same workflow for animal feed and beverages. Staff record stock movements on their phones, keep the item lists up to date, and review the numbers in Google Sheets. Select a screenshot to see it at full size.</p>
       <nav aria-label="Stock categories"><a href="#feed">Animal feed ↓</a><a href="#beverages">Beverages ↓</a></nav>
     </header>
     <section id="feed" class="stock-section feed" aria-labelledby="feed-title">
       <header>
         <h2 id="feed-title">Animal feed</h2>
-        <p class="section-summary">The feed log covers raw ingredients and portions prepared for visitors. Items have a category and a unit so staff can record quantities consistently.</p>
+        <p class="section-summary">The feed log covers raw ingredients and portions prepared for visitors. Items have a category, a price, and a unit so staff can record quantities consistently.</p>
+        <p class="section-summary">Staff can add, rename, or change any item, and remove it once its stock reaches zero. Past records stay in the log.</p>
       </header>
       <div class="screens">
         <figure>
@@ -36,10 +37,17 @@
         </figure>
         <figure>
           <a class="screen-link" href="images/feed-catalog.webp" aria-label="Enlarge feed catalog screenshot">
-            <span class="screen-frame"><img src="images/feed-catalog.webp" width="390" height="510" alt="Mobile feed catalog showing the Add new and Change unit tabs above the name, category, and unit fields." loading="lazy"></span>
+            <span class="screen-frame"><img src="images/feed-catalog.webp" width="390" height="684" alt="Mobile feed catalog editing apples: the item's category, unit, price, and stock, tabs for name, category, price, and unit, and a delete button that is off while stock remains." loading="lazy"></span>
             <span class="screen-title">Feed catalog <span class="enlarge" aria-hidden="true">⤢</span></span>
           </a>
-          <figcaption>Each item has a name, category, and unit of measure.</figcaption>
+          <figcaption>Staff can change an item's name, category, price, or unit. Removing it is only possible when the stock is zero.</figcaption>
+        </figure>
+        <figure>
+          <a class="screen-link" href="images/feed-feeding.webp" aria-label="Enlarge feeding groups screenshot">
+            <span class="screen-frame"><img src="images/feed-feeding.webp" width="390" height="679" alt="Mobile form for the Tiger/Crocodile feeding group, with each animal shown as a removable tag, a field to add another animal, and a delete button." loading="lazy"></span>
+            <span class="screen-title">Feeding groups <span class="enlarge" aria-hidden="true">⤢</span></span>
+          </a>
+          <figcaption>A feeding group lists the animals that share a portion. Staff can add or remove animals, and the remaining cups move to the new group name.</figcaption>
         </figure>
         <figure>
           <a class="screen-link" href="images/feed-report.webp" aria-label="Enlarge feed report screenshot">
@@ -54,6 +62,7 @@
       <header>
         <h2 id="beverages-title">Beverages</h2>
         <p class="section-summary">The beverage log records purchases, stock issued, and counts on hand. The catalog keeps track of how many pieces come in each pack or case.</p>
+        <p class="section-summary">Drinks can be renamed, given a new pack size, or removed once they are out of stock.</p>
       </header>
       <div class="screens">
         <figure>
@@ -65,10 +74,10 @@
         </figure>
         <figure>
           <a class="screen-link" href="images/beverage-catalog.webp" aria-label="Enlarge beverage catalog screenshot">
-            <span class="screen-frame"><img src="images/beverage-catalog.webp" width="390" height="510" alt="Mobile beverage catalog showing the Add new and Change unit tabs and the pieces per pack field." loading="lazy"></span>
+            <span class="screen-frame"><img src="images/beverage-catalog.webp" width="390" height="599" alt="Mobile beverage catalog editing a bottled water: its case size and stock in cases and pieces, tabs for name and purchase unit, and a delete button." loading="lazy"></span>
             <span class="screen-title">Beverage catalog <span class="enlarge" aria-hidden="true">⤢</span></span>
           </a>
-          <figcaption>Each drink has a purchase unit and a number of pieces per pack or case.</figcaption>
+          <figcaption>Each drink has a purchase unit and a number of pieces per pack or case. A new name is applied to every past record, so the stock count stays the same.</figcaption>
         </figure>
         <figure>
           <a class="screen-link" href="images/beverage-report.webp" aria-label="Enlarge beverage report screenshot">
